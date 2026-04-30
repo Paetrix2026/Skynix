@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environments
+.env
+
+# Firebase
+firebase-key.json
+
+# Media
+*.m4a
+*.webm
+*.mp4
+
+# OS
+.DS_Store
